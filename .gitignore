@@ -1,0 +1,13 @@
+.godot/
+bin/
+obj/
+/android/
+.idea/
+.vs/
+publish/
+Properties/
+packages/
+*.user
+*.DotSettings.user
+export.log
+progress.save*
