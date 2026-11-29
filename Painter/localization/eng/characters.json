@@ -1,0 +1,16 @@
+{
+  "PAINTER-PAINTER.aromaPrinciple": "Lore",
+  "PAINTER-PAINTER.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "PAINTER-PAINTER.banter.dead.endTurnPing": "...",
+  "PAINTER-PAINTER.cardsModifierDescription": "__ cards will now appear in rewards and shops.",
+  "PAINTER-PAINTER.cardsModifierTitle": "__ Cards",
+  "PAINTER-PAINTER.description": "A painter who climbed the Spire in search of a view worth painting.\nLost among its spirits, he now fights with ink and brush to finish his masterpiece.",
+  "PAINTER-PAINTER.eventDeathPrevention": "Co-op survival line",
+  "PAINTER-PAINTER.goldMonologue": "Line spoken when obtaining a large amount of gold",
+  "PAINTER-PAINTER.possessiveAdjective": "his/her/its",
+  "PAINTER-PAINTER.pronounObject": "him/her/it",
+  "PAINTER-PAINTER.pronounPossessive": "his/hers/its",
+  "PAINTER-PAINTER.pronounSubject": "he/she/it",
+  "PAINTER-PAINTER.title": "The Painter",
+  "PAINTER-PAINTER.titleObject": "The Painter"
+}
