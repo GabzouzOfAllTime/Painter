@@ -25,13 +25,6 @@ Channel ink into your Bonsai, ink Kanji onto the battlefield, and call spirits t
    (it should contain `Painter.dll`, `Painter.pck` and `Painter.json`).
 4. Launch the game and enable the mod.
 
-## Building from source
-
-1. Clone this repository.
-2. Open the project in JetBrains Rider (or any .NET IDE).
-3. Build the project; the build locates your Slay the Spire 2 install via `Sts2PathDiscovery.props`.
-4. Export the Godot `.pck` and copy the output into your `mods/Painter` folder.
-
 ## Feedback
 
 Bug reports and balance suggestions are welcome — open an [issue](../../issues).
